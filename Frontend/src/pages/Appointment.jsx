@@ -1,0 +1,10 @@
+import React from 'react';
+import Hero from '../components/Hero';
+import AppointmentForm from '../components/AppointmentForm';    
+const Appointment=()=>{
+    return <div>
+        <Hero title={"Schedule Your Appointment| CareConnect"} imageUrl={"/Images/Signin.png"}/>
+        <AppointmentForm/>
+    </div>
+};
+export default Appointment;
